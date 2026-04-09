@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(xcodebuild -project BlackHole.xcodeproj -scheme BlackHole -destination 'platform=iOS Simulator,name=iPhone 16 Pro' -configuration Debug build)",
+      "Bash(xcodebuild -project /Users/hades/Desktop/Code/26/04/0408-2/BlackHole/BlackHole.xcodeproj -scheme BlackHole -destination 'platform=iOS Simulator,name=iPhone 16 Pro' -configuration Debug build)",
+      "Bash(xcodebuild -scheme BlackHole -destination 'platform=iOS Simulator,name=iPhone 16' build)"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+PODS:
+  - Adjust (5.5.3):
+    - Adjust/Adjust (= 5.5.3)
+  - Adjust/Adjust (5.5.3):
+    - AdjustSignature (= 3.62.0)
+  - AdjustSignature (3.62.0)
+  - Alamofire (5.11.1)
+  - SDWebImage (5.21.7):
+    - SDWebImage/Core (= 5.21.7)
+  - SDWebImage/Core (5.21.7)
+
+DEPENDENCIES:
+  - Adjust
+  - Alamofire
+  - SDWebImage
+
+SPEC REPOS:
+  trunk:
+    - Adjust
+    - AdjustSignature
+    - Alamofire
+    - SDWebImage
+
+SPEC CHECKSUMS:
+  Adjust: 62f433e6c0d021cb9d46ca7d9806736d29313767
+  AdjustSignature: 682d788005a6e21557913a9dc0381ae8d943ca0a
+  Alamofire: eec6cd8f73b242b59e34153a606a909eb9864b14
+  SDWebImage: e9fc87c1aab89a8ab1bbd74eba378c6f53be8abf
+
+PODFILE CHECKSUM: f45a77536dfc0904f339498aa821b501b9b0b011
+
+COCOAPODS: 1.16.2

@@ -1,0 +1,6 @@
+framework module Pods_BlackHole {
+  umbrella header "Pods-BlackHole-umbrella.h"
+
+  export *
+  module * { export * }
+}
